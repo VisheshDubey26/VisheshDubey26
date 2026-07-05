@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+  <!-- Dark Background -->
+  <rect width="1200" height="400" fill="#0D1117" />
+  
+  <!-- Grid Pattern -->
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#30363D" stroke-width="0.5" opacity="0.5"/>
+    </pattern>
+    
+    <!-- Subtle Glow Filters -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="15" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    <filter id="glow-light" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <!-- Electric Cyan Gradient -->
+    <linearGradient id="cyan-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00FFFF" />
+      <stop offset="100%" stop-color="#0088FF" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="1200" height="400" fill="url(#grid)" />
+
+  <!-- Background Abstract Shapes (Subtle Glow) -->
+  <circle cx="1050" cy="100" r="150" fill="#00FFFF" opacity="0.05" filter="url(#glow)"/>
+  <circle cx="150" cy="350" r="200" fill="#00FFFF" opacity="0.03" filter="url(#glow)"/>
+
+  <!-- Left Accent Line -->
+  <rect x="80" y="100" width="4" height="200" fill="url(#cyan-gradient)" rx="2" filter="url(#glow-light)"/>
+
+  <!-- Text Content -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <!-- Name -->
+    <text x="120" y="160" font-size="64" font-weight="800" fill="#FFFFFF" letter-spacing="-1.5">
+      Vishesh Kumar Dubey
+    </text>
+    
+    <!-- Role -->
+    <text x="120" y="215" font-size="28" font-weight="600" fill="#00FFFF" letter-spacing="1.5">
+      Software Engineer | Backend &amp; AI Applications
+    </text>
+    
+    <!-- Bio / Description -->
+    <text x="120" y="275" font-size="20" font-weight="400" fill="#8B949E">
+      Building reliable backend systems and AI-powered applications
+    </text>
+    <text x="120" y="310" font-size="20" font-weight="400" fill="#8B949E">
+      that solve real-world problems.
+    </text>
+  </g>
+
+  <!-- Right Geometric Accents -->
+  <g transform="translate(900, 150)">
+    <path d="M0,50 L50,0 L100,50 L50,100 Z" fill="none" stroke="#00FFFF" stroke-width="2" opacity="0.8" filter="url(#glow-light)"/>
+    <path d="M25,50 L50,25 L75,50 L50,75 Z" fill="#00FFFF" opacity="0.2"/>
+    <circle cx="130" cy="80" r="6" fill="#00FFFF" opacity="0.6" />
+    <circle cx="130" cy="110" r="4" fill="#00FFFF" opacity="0.4" />
+    <circle cx="130" cy="135" r="2" fill="#00FFFF" opacity="0.2" />
+    
+    <!-- Decorative Tech Dots/Lines -->
+    <line x1="-50" y1="120" x2="20" y2="120" stroke="#30363D" stroke-width="2" />
+    <line x1="20" y1="120" x2="40" y2="140" stroke="#30363D" stroke-width="2" />
+    <line x1="40" y1="140" x2="90" y2="140" stroke="#00FFFF" stroke-width="2" opacity="0.5"/>
+    <circle cx="-50" cy="120" r="3" fill="#8B949E" />
+    <circle cx="90" cy="140" r="4" fill="#00FFFF" filter="url(#glow-light)"/>
+  </g>
+</svg>
